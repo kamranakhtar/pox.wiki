@@ -1,1 +1,1 @@
-Welcome to the pox wiki!
+Welcome to the POX wiki!
